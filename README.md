@@ -3,6 +3,8 @@
 
 My Chinese name is Jianbin Chen, and you can call me Jianbin.
 
+I’m building [Clever](https://github.com/funky-eyes/clever), a self-hosted AI gateway in Java. [Try the inventory example](https://github.com/funky-eyes/clever/tree/main/examples/openapi-to-mcp) to turn an existing REST endpoint into an MCP tool using its OpenAPI document. No model API key required.
+
 <!-- GitHub Stats Extended -->
 <a href="https://github.com/stats-organization/github-stats-extended">
   <img src="https://github-stats-extended.vercel.app/api?username=funky-eyes&show_icons=true&theme=gruvbox" alt="GitHub Stats" />
